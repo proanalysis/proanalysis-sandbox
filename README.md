@@ -28,21 +28,3 @@ virsh net-start proanalysis-airgap
 
 # Run the orchestrator API
 uvicorn sandbox_runner:app --host 127.0.0.1 --port 8080
-
-API Endpoints
-
-    POST /api/v1/sessions — Allocate an interactive VM slot, attach an optional sample, and return VNC/session metadata.
-
-    GET /api/v1/sessions — List active sandbox sessions and current slot capacity (X/8).
-
-    DELETE /api/v1/sessions/{session_id} — Force-terminate a guest domain and wipe its ephemeral QCOW2 overlay.
-
-Infrastructure Partners
-
-    BlueServers — Official Bare-Metal Infrastructure Partner (Sponsor Slot)
-
-    High-performance dedicated bare-metal hosting powering ProAnalysis's Germany KVM sandbox node.
-
-License
-
-Released under the MIT License. Built strictly for defensive security research, malware triage, and educational use.
